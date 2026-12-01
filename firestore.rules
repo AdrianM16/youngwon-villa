@@ -1,0 +1,18 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Change this email to the owner's admin email (same as FB_ADMINS in firebase-config.js).
+    function isAdmin() {
+      return request.auth != null && request.auth.token.email in ['owner@gmail.com'];
+    }
+    // Website content (calendar, rates, rules): everyone can read, only the admin can change.
+    match /site/{doc} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+    // Reservations list: admin only. Guests can never see it.
+    match /private/{rest=**} {
+      allow read, write: if isAdmin();
+    }
+  }
+}
