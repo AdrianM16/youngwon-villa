@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Youngwon's Villa</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800;900&family=Great+Vibes&family=Oswald:wght@600&display=swap" rel="stylesheet">
-<style>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Youngwon's Villa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800;900&family=Great+Vibes&family=Oswald:wght@600&display=swap" rel="stylesheet">
+    <style>
 /* VOICE: warm, welcoming host; calm and clear like the printed guest handbook.
    IDEA: the villa's own handbook come to life — navy covers, gold rules, cream pages.
    PICTURE: the lit private pool, large, framed in a gold arch.
@@ -212,32 +212,32 @@ body.edit #bar{display:flex}#bar .btn.ghost{color:#fff}#bar span{font-size:14px}
 @media(prefers-reduced-motion:reduce){.view{animation:none}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
 </style>
-<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
-</head>
-<body>
-<header><div class="hd">
-<a class="logo" href="#home">Youngwon's <i>Villa</i></a>
-<nav id="nav" aria-label="Pages"></nav>
-<a class="btn sm" href="#book">Book now</a>
-<button class="btn sm ghost adminbtn" id="admT" hidden>Edit site</button>
-</div></header>
-<main id="main"></main>
-<footer class="band" id="foot"></footer>
-<div id="bar"><span id="barMsg">Edit mode: click any dashed text to change it</span><button class="btn sm ghost" data-a="undo">Undo</button><button class="btn sm ghost" data-a="discard">Discard</button><button class="btn sm" data-a="save">Save changes</button><button class="btn sm ghost" data-a="exit">Done</button></div>
-<a id="fab" class="msgr" href="https://m.me/61596974015977" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.36 2 2 6.13 2 11.7c0 2.91 1.19 5.44 3.14 7.17V22l2.86-1.57c1.25.35 2.58.53 4 .53 5.64 0 10-4.13 10-9.7S17.64 2 12 2zm1 13.06-2.55-2.72-4.98 2.72 5.48-5.81 2.6 2.72 4.93-2.72L13 15.06z"/></svg>Message host</a>
-<div id="toast" role="status"></div>
-<div id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer"><figure><img alt=""><figcaption><b id="lbt"></b><span id="lbc"></span><i id="lbn"></i></figcaption></figure><button class="lbn lbp" data-a="lbprev" aria-label="Previous photo">‹</button><button class="lbn lbx" data-a="lbnext" aria-label="Next photo">›</button><button class="btn sm lbclose" data-a="lbclose">Close</button></div>
-<!-- Firebase (free): saves admin edits online so every visitor sees them right away. Settings are in firebase-config.js -->
-<script src="firebase-config.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><radialGradient id="pOrn" cx=".35" cy=".35"><stop offset="0" stop-color="#ff8a80"/><stop offset=".5" stop-color="#d0202a"/><stop offset="1" stop-color="#6d0a10"/></radialGradient><radialGradient id="pOrnG" cx=".35" cy=".35"><stop offset="0" stop-color="#fff2b8"/><stop offset=".5" stop-color="#e8b94a"/><stop offset="1" stop-color="#7a5410"/></radialGradient>
-<symbol id="pFlk" viewBox="0 0 40 40"><g stroke="#e8b94a" stroke-width="2.6" stroke-linecap="round" fill="none"><path d="M20 3v34M5.3 11.5l29.4 17M5.3 28.5l29.4-17"/><path d="M15 6l5 5 5-5M15 34l5-5 5 5M6 17l7 2-2-7M34 23l-7-2 2 7M6 23l7-2-2 7M34 17l-7 2 2-7"/></g></symbol>
-<symbol id="pHat" viewBox="0 0 60 50"><path d="M6 38 C10 14 30 2 48 10 C40 14 36 24 44 38Z" fill="#d0202a"/><rect x="2" y="34" width="46" height="11" rx="5.5" fill="#fff"/><circle cx="50" cy="12" r="6" fill="#fff"/></symbol>
-<symbol id="pTree" viewBox="0 0 20 26"><path d="M10 1 L18 18 H2Z" fill="#1d6b3a"/><path d="M10 6 L16 18 H4Z" fill="#258a4a"/><rect x="8.5" y="18" width="3" height="6" fill="#7a4a1c"/><circle cx="10" cy="2" r="1.8" fill="#e8b94a"/></symbol>
-<symbol id="pGift" viewBox="0 0 140 120"><rect x="14" y="44" width="112" height="72" fill="#c9a14a"/><rect x="8" y="30" width="124" height="20" fill="#e2bd62"/><rect x="62" y="30" width="16" height="86" fill="#c4161f"/><path d="M70 30 C46 2 24 18 46 30 Z M70 30 C94 2 116 18 94 30Z" fill="#d0202a"/><circle cx="70" cy="30" r="7" fill="#a8121a"/></symbol></defs></svg>
-<script>
+    <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+  </head>
+  <body>
+    <header><div class="hd">
+    <a class="logo" href="#home">Youngwon's <i>Villa</i></a>
+    <nav id="nav" aria-label="Pages"></nav>
+    <a class="btn sm" href="#book">Book now</a>
+    <button class="btn sm ghost adminbtn" id="admT" hidden>Edit site</button>
+  </div></header>
+  <main id="main"></main>
+  <footer class="band" id="foot"></footer>
+  <div id="bar"><span id="barMsg">Edit mode: click any dashed text to change it</span><button class="btn sm ghost" data-a="undo">Undo</button><button class="btn sm ghost" data-a="discard">Discard</button><button class="btn sm" data-a="save">Save changes</button><button class="btn sm ghost" data-a="exit">Done</button></div>
+  <a id="fab" class="msgr" href="https://m.me/61596974015977" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.36 2 2 6.13 2 11.7c0 2.91 1.19 5.44 3.14 7.17V22l2.86-1.57c1.25.35 2.58.53 4 .53 5.64 0 10-4.13 10-9.7S17.64 2 12 2zm1 13.06-2.55-2.72-4.98 2.72 5.48-5.81 2.6 2.72 4.93-2.72L13 15.06z"/></svg>Message host</a>
+  <div id="toast" role="status"></div>
+  <div id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer"><figure><img alt=""><figcaption><b id="lbt"></b><span id="lbc"></span><i id="lbn"></i></figcaption></figure><button class="lbn lbp" data-a="lbprev" aria-label="Previous photo">‹</button><button class="lbn lbx" data-a="lbnext" aria-label="Next photo">›</button><button class="btn sm lbclose" data-a="lbclose">Close</button></div>
+  <!-- Firebase (free): saves admin edits online so every visitor sees them right away. Settings are in firebase-config.js -->
+  <script src="firebase-config.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><radialGradient id="pOrn" cx=".35" cy=".35"><stop offset="0" stop-color="#ff8a80"/><stop offset=".5" stop-color="#d0202a"/><stop offset="1" stop-color="#6d0a10"/></radialGradient><radialGradient id="pOrnG" cx=".35" cy=".35"><stop offset="0" stop-color="#fff2b8"/><stop offset=".5" stop-color="#e8b94a"/><stop offset="1" stop-color="#7a5410"/></radialGradient>
+  <symbol id="pFlk" viewBox="0 0 40 40"><g stroke="#e8b94a" stroke-width="2.6" stroke-linecap="round" fill="none"><path d="M20 3v34M5.3 11.5l29.4 17M5.3 28.5l29.4-17"/><path d="M15 6l5 5 5-5M15 34l5-5 5 5M6 17l7 2-2-7M34 23l-7-2 2 7M6 23l7-2-2 7M34 17l-7 2 2-7"/></g></symbol>
+  <symbol id="pHat" viewBox="0 0 60 50"><path d="M6 38 C10 14 30 2 48 10 C40 14 36 24 44 38Z" fill="#d0202a"/><rect x="2" y="34" width="46" height="11" rx="5.5" fill="#fff"/><circle cx="50" cy="12" r="6" fill="#fff"/></symbol>
+  <symbol id="pTree" viewBox="0 0 20 26"><path d="M10 1 L18 18 H2Z" fill="#1d6b3a"/><path d="M10 6 L16 18 H4Z" fill="#258a4a"/><rect x="8.5" y="18" width="3" height="6" fill="#7a4a1c"/><circle cx="10" cy="2" r="1.8" fill="#e8b94a"/></symbol>
+  <symbol id="pGift" viewBox="0 0 140 120"><rect x="14" y="44" width="112" height="72" fill="#c9a14a"/><rect x="8" y="30" width="124" height="20" fill="#e2bd62"/><rect x="62" y="30" width="16" height="86" fill="#c4161f"/><path d="M70 30 C46 2 24 18 46 30 Z M70 30 C94 2 116 18 94 30Z" fill="#d0202a"/><circle cx="70" cy="30" r="7" fill="#a8121a"/></symbol></defs></svg>
+  <script>
 {
 const D={
 brand:{tagline:"A private staycation in Deca Clark",heroTitle:"Youngwon's Villa",heroText:"Your own private pool, a rooftop chill spot and two air-conditioned bedrooms in a two-storey home. Good for 10 guests, overnight stay included.",announce:"Now open for bookings starting December 1, 2026. First come, first served."},
@@ -264,7 +264,7 @@ calc:{weekday:5500,weekend:6500,included:10,max:15,dayFee:150,nightFee:300,comfy
 rateInc:["Good for 10 guests, overnight stay included","Check-in 3:00 PM, check-out 12:00 PM","Private pool and rooftop access","Free use of the rooftop tent"],
 howItWorks:["The package covers up to 10 guests, including staying overnight, at no extra charge.","With 2 air-conditioned bedrooms, the villa is most comfortable for 6. Overnight guests choose where to sleep: the 2 bedrooms, the living area, or the rooftop tent (free).","Maximum of 15 guests. The 11th to 15th guest pays a visitor fee.","Day visitors must leave by 10:00 PM. Visitors need the host's approval.","The booking guest is responsible for all guests and visitors."],
 steps:["Check the calendar for open dates.","Send your dates and number of guests to our host, Ryza May, on Messenger, or by text or call.","We confirm your reservation. First come, first served.","Your door code is sent before you arrive."],
-bookings:[{date:"2026-12-05",status:"booked",note:"3:00 PM – Dec 6, 12:00 PM"},{date:"2026-12-15",status:"booked",note:"3:00 PM – Dec 16, 12:00 PM"},{date:"2026-12-20",status:"booked",note:"3:00 PM – 11:00 PM (half day)"},{date:"2026-12-21",status:"booked",note:"Possible early check-in"},{date:"2026-12-24",status:"booked",note:"3:00 PM – Dec 25, 12:00 PM"},{date:"2026-12-27",status:"booked",note:"3:00 PM – Dec 28, 12:00 PM"}],
+bookings:[{date:"2026-12-05",status:"booked",note:"3:00 PM – Dec 6, 12:00 PM"},{date:"2026-12-12",status:"booked",note:"3:00 PM – Dec 13, 12:00 PM"} ,{date:"2026-12-13",status:"booked",note:"3:00 PM – Dec 14, 12:00 PM"},{date:"2026-12-15",status:"booked",note:"3:00 PM – Dec 16, 12:00 PM"},{date:"2026-12-20",status:"booked",note:"3:00 PM – 11:00 PM (half day)"},{date:"2026-12-21",status:"booked",note:"Possible early check-in"},{date:"2026-12-24",status:"booked",note:"3:00 PM – Dec 25, 12:00 PM"},{date:"2026-12-27",status:"booked",note:"3:00 PM – Dec 28, 12:00 PM"}],
 rules:[
 {t:"General house rules",i:["Only registered guests may stay overnight.","No pets unless approved by the host.","Shoes must be placed on the shoe rack provided.","Turn off the lights, aircon, and TV when not in use."]},
 {t:"Check-in & check-out",i:["Check-in time: 3:00 PM","Check-out time: 12:00 PM","Your door code will be sent before you arrive. Keep it private.","Early check-in or late check-out needs the host's approval."]},
